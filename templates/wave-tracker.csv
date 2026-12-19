@@ -1,0 +1,5 @@
+AppID,ApplicationName,Environment,CurrentHost,Strategy6R,Wave,Owner,Dependencies,TargetAzureService,Status,CutoverWindowUTC
+APP-001,Internal-Docs-Portal,Dev,onprem-web-01,Rehost,Wave 0 - Pilot,platform-team,DNS,Azure VM,Planned,2026-01-15T02:00Z
+APP-002,Inventory-API,UAT,onprem-app-02,Replatform,Wave 1 - Low Risk,app-team,SQL-01;KV-01,App Service,Planned,2026-02-01T02:00Z
+APP-003,Orders-Worker,Prod,onprem-wrk-03,Refactor,Wave 2 - Core Apps,core-team,Queue-01;DB-02,AKS / Container Apps,Assessment,2026-02-20T02:00Z
+APP-004,Legacy-Reporting-X,Prod,onprem-old-04,Retire,Wave 0 - Pilot,bi-team,None,Archive Blob,Planned,2026-01-20T02:00Z
